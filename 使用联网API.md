@@ -1,12 +1,18 @@
+# 使用联网API
+
+提供一套实用、可靠的联网API不是本项目的主要目标,但本项目的联网模块是与其他模块完全解耦的,可以当作独立模块来使用。
+
+## API
+
 本项目的联网API封装在 `io.github.winterreisender.jkdrcom.core` 子模块中的 `JKDrcomTask` 类里
 
 ```kt
 class JKDrcomTask(
-    val username: String,
-    val password: String,
-    val hostInfo: HostInfo,
-    val maxRetry :Int = Constants.DEFAULT_MAX_RETRY,
-    val communication :JKDCommunication,
+    val username: String, //用户名
+    val password: String, //密码
+    val hostInfo: HostInfo, //主机信息
+    val maxRetry :Int = Constants.DEFAULT_MAX_RETRY, //重试次数
+    val communication :JKDCommunication, //共享对象
 ) : Runnable {
     //具体实现
 }
@@ -33,7 +39,6 @@ open class JKDCommunication {
 }
 ```
 
-
-
+## 示例
 
 具体实例: [CLI](https://github.com/Winterreisender/JKDrcom/blob/master/src/main/java/io/github/winterreisender/jkdrcom/cli/Main.kt)
