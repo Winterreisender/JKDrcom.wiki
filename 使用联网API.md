@@ -1,8 +1,6 @@
-# 使用联网API
-
 提供一套实用、可靠的联网API不是本项目的主要目标,但本项目的联网模块是与其他模块完全解耦的,可以当作独立模块来使用。
 
-## API
+## 联网API
 
 本项目的联网API封装在 `io.github.winterreisender.jkdrcom.core` 子模块中的 `JKDrcomTask` 类里
 
